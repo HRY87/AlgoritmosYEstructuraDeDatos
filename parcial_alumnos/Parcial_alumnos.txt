@@ -1,0 +1,34 @@
+Ejercicio 1:  
+Dada la siguiente estructura t_alumno: 
+• dni: Entero sin signo 
+• apellido: cadena de 20 caracteres 
+• nombres: cadena de 20 caracteres 
+• cod_carrera: cadena 3 caracteres (INF, ELE, IND, MED, ABO) 
+• materias: t_materias 
+Y la siguiente estructura de t_materias: 
+• materias: Array de 50 t_materias 
+• cant_materias: entero sin signo 
+Y la siguiente estructura de t_materia: 
+• cod_materia: entero sin signo de 4 digitos 
+• cod_cursada: cadena de 6 caracteres (ej 20242C) 
+• nota_final: entero sin signo del 1 al 10 
+Se pide: 
+• Crear una lista simplemente enlazada de Alumnos. 
+• Crear un archivo de texto como lote de pruebas con al menos 20 alumnos sin ningún orden en particular y 
+cargarlos en la lista de la manera más eficiente posible. 
+• Crear una función que ordene los elementos de la lista utilizando el algoritmo de inserción con diferentes crite
+rios: 
+o DNI 
+o Apellido, Nombres y DNI 
+o Carrera, Apellido, Nombres y DNI 
+o Mejor Promedio 
+o Carrera y Mejor Promedio sin contar aplazos 
+Muestre los resultados por pantalla. 
+•  Crear una función que invierta la lista simplemente enlazada de manera recursiva. Muestre los resultados por 
+pantalla. 
+Pasos para ordenar una lista por inserción: 
+• Crear un puntero auxiliar a lista 
+• Ir sacando los nodos de la lista original de a 1 e insertarlos ordenados en la lista auxiliar. 
+• El algoritmo finaliza cuando la lista original no tiene mas nodos.  
+• Resetear el puntero original de la lista a la nueva lista. 
+No debe borrar o recrear nodos.
